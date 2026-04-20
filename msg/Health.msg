@@ -1,5 +1,5 @@
 std_msgs/Header header
-float32 total_feature_ratio
+float32 valid_feature_ratio
 float32 tracked_feature_ratio
 float32 pixel_covariance_ratio
 float32 nis_z_score_rmse
